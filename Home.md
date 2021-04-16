@@ -5,7 +5,7 @@ Arduino project that uses a Wiegand keypad to work as a garage door opener. The 
 **REPLACE THIS:**  <img src="https://raw.githubusercontent.com/gord888/Arduino-GarageDoorOpener/master/images/original.jpg" alt="arduino" width="25%" height="25%"> 
 <br/>
 <br/>
-**WITH THIS:**  <img src="./images/weigand_keypad.jpg" alt="arduino" width="25%" height="25%"> 
+**WITH THIS:**  <img src="https://raw.githubusercontent.com/gord888/Arduino-GarageDoorOpener/master/images/weigand_keypad.jpg" alt="arduino" width="25%" height="25%"> 
 <br/>
 
 # Why?
@@ -95,7 +95,7 @@ Basic assembly is basically a few main parts:
 ## Through-hold Board with Arduino
 Basically you're looking to get your Arduino board soldered to the through-hole board (with sockets - not directly) along with some wires so you can hook into the relays and keypad.  See images below.
 <br/>
-<img src="./images/arduino_LI.jpg" alt="arduino" width="50%" height="50%">
+<img src="https://raw.githubusercontent.com/gord888/Arduino-GarageDoorOpener/master/images/arduino_LI.jpg" alt="arduino" width="50%" height="50%">
 
 ## Garage Door Wireup
 As stated earlier, newer garage door openers don't have two pins on the main unit to short to trigger the garage door to open.  With no easy access, you'll have to sacrifice a garage door remote to make it work.  The unit i used was from LiftMaster and is designed to be used in your car.  Opening up the casing and you'll see a very simple mainboard - we'll use relays to act as button presses.  
@@ -103,7 +103,7 @@ As stated earlier, newer garage door openers don't have two pins on the main uni
 1) Add wire to the buttons so we can hook it up to the relays
 2) Add wire to the solder points where the battery normally goes.  We'll use the +5v from the arduino to power it rather use batteries
 <br/>
-<img src="./images/garage_door_remote_annotated.jpg" alt="arduino" width="50%" height="50%">
+<img src="https://raw.githubusercontent.com/gord888/Arduino-GarageDoorOpener/master/images/garage_door_remote_annotated.jpg" alt="arduino" width="50%" height="50%">
 <br/>
 ## Connecting It All Together
 This is the easy part - while the picture is messy, i assure you, it's not all that bad.
@@ -119,7 +119,7 @@ Weigand Keypad
 - connect to arduino
 
 <br/>
-<img src="./images/all_wired.jpg" alt="arduino" width="50%" height="50%">
+<img src="https://raw.githubusercontent.com/gord888/Arduino-GarageDoorOpener/master/images/all_wired.jpg" alt="arduino" width="50%" height="50%">
 
 ## New - Door Close Feature
 I still had a working LiftMaster keypad.  The "enter" button acts as a door close feature.  The main unit knows that pressing the "enter" button will only close doors if they are open.  Having this feature is easier than having to punch in the full code to close the door.
