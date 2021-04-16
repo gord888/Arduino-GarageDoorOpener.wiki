@@ -53,7 +53,7 @@ The schematic below shows the main circuitry.  The Arduino Nano accepts 12v in V
 Note: 
 Not shown on the schematic is that you need power to the relays.  I purchased 5v relays, so the +5v was drawn from the Arduino +5v.  There are 12v relays available too, in which case you'll draw power from the 12v power supply.
 
-![schematic](./images/schematic.png)
+![schematic](https://raw.githubusercontent.com/gord888/Arduino-GarageDoorOpener/master/images/schematic.png)
 
 
 # Parts
