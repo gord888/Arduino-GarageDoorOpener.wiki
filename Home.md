@@ -2,7 +2,7 @@
 Arduino project that uses a Wiegand keypad to work as a garage door opener. The purpose of this project is to replace the LiftMaster keypad with something more durable and robust.
 
 <br/>
-**REPLACE THIS:**  <img src="../images/original.jpg" alt="arduino" width="25%" height="25%"> 
+**REPLACE THIS:**  <img src="../blob/master/images/original.jpg" alt="arduino" width="25%" height="25%"> 
 <br/>
 <br/>
 **WITH THIS:**  <img src="./images/weigand_keypad.jpg" alt="arduino" width="25%" height="25%"> 
